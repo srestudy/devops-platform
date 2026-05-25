@@ -1,0 +1,93 @@
+INFO Watching for file changes with StatReloader
+WARNING Unauthorized: /api/system/users/me/
+WARNING "GET /api/system/users/me/ HTTP/1.1" 401 91
+INFO [构建触发] Job: test1, user: admin
+INFO [Redis] 连接成功，模式: single
+INFO [构建触发] 构建已开始: job=test1, build=#1, id=1
+INFO "POST /api/cicd/jobs/3/build/ HTTP/1.1" 200 104
+INFO "GET /api/system/users/profile/ HTTP/1.1" 200 786
+INFO "GET /api/system/permissions/menu_tree/ HTTP/1.1" 200 3873
+WARNING Unauthorized: /api/system/users/profile/
+WARNING Unauthorized: /api/system/permissions/menu_tree/
+WARNING "GET /api/system/users/profile/ HTTP/1.1" 401 350
+WARNING "GET /api/system/permissions/menu_tree/ HTTP/1.1" 401 350
+INFO "POST /api/system/login/ HTTP/1.1" 200 555
+INFO "GET /api/system/users/profile/ HTTP/1.1" 200 786
+INFO "GET /api/system/permissions/menu_tree/ HTTP/1.1" 200 3873
+/Users/Zhuanz1/devops-test/devops-platform/venv/lib/python3.12/site-packages/rest_framework/pagination.py:198: UnorderedObjectListWarning: Pagination may yield inconsistent results with an unordered object_list: <class 'apps.repository.models.Template'> QuerySet.
+  paginator = self.django_paginator_class(queryset, page_size)
+INFO "GET /api/repository/templates/?page=1&page_size=10&keyword=&type= HTTP/1.1" 200 512
+/Users/Zhuanz1/devops-test/devops-platform/venv/lib/python3.12/site-packages/rest_framework/pagination.py:198: UnorderedObjectListWarning: Pagination may yield inconsistent results with an unordered object_list: <class 'apps.jenkins.models.JenkinsServer'> QuerySet.
+  paginator = self.django_paginator_class(queryset, page_size)
+INFO "GET /api/jenkins/servers/ HTTP/1.1" 200 267
+INFO Testing Jenkins connection: url=http://10.29.123.84:30683, username=admin
+INFO Jenkins connection success: version=EXCLUSIVE
+INFO "POST /api/jenkins/servers/1/test_connection/ HTTP/1.1" 200 70
+INFO Testing Jenkins connection: url=http://10.29.123.84:30683, username=admin
+INFO Jenkins connection success: version=EXCLUSIVE
+INFO "POST /api/jenkins/servers/1/test_connection/ HTTP/1.1" 200 70
+/Users/Zhuanz1/devops-test/devops-platform/venv/lib/python3.12/site-packages/rest_framework/pagination.py:198: UnorderedObjectListWarning: Pagination may yield inconsistent results with an unordered object_list: <class 'apps.system.models.User'> QuerySet.
+  paginator = self.django_paginator_class(queryset, page_size)
+/Users/Zhuanz1/devops-test/devops-platform/venv/lib/python3.12/site-packages/rest_framework/pagination.py:198: UnorderedObjectListWarning: Pagination may yield inconsistent results with an unordered object_list: <class 'apps.system.models.Role'> QuerySet.
+  paginator = self.django_paginator_class(queryset, page_size)
+INFO "GET /api/system/users/?page=1&page_size=10&keyword= HTTP/1.1" 200 423
+INFO "GET /api/system/roles/?page_size=1000 HTTP/1.1" 200 1436
+INFO "GET /api/system/depts/tree/ HTTP/1.1" 200 217
+INFO "GET /api/repository/templates/?page=1&page_size=10&keyword=&type= HTTP/1.1" 200 512
+/Users/Zhuanz1/devops-test/devops-platform/venv/lib/python3.12/site-packages/rest_framework/pagination.py:198: UnorderedObjectListWarning: Pagination may yield inconsistent results with an unordered object_list: <class 'apps.repository.models.Script'> QuerySet.
+  paginator = self.django_paginator_class(queryset, page_size)
+INFO "GET /api/repository/scripts/ HTTP/1.1" 200 89
+/Users/Zhuanz1/devops-test/devops-platform/venv/lib/python3.12/site-packages/rest_framework/pagination.py:198: UnorderedObjectListWarning: Pagination may yield inconsistent results with an unordered object_list: <class 'apps.cicd.models.Job'> QuerySet.
+  paginator = self.django_paginator_class(queryset, page_size)
+/Users/Zhuanz1/devops-test/devops-platform/venv/lib/python3.12/site-packages/rest_framework/pagination.py:198: UnorderedObjectListWarning: Pagination may yield inconsistent results with an unordered object_list: <class 'apps.cmdb.models.App'> QuerySet.
+  paginator = self.django_paginator_class(queryset, page_size)
+INFO "GET /api/cicd/jobs/?page=1&page_size=10&keyword=&job_type= HTTP/1.1" 200 407
+INFO "GET /api/jenkins/servers/?page_size=1000 HTTP/1.1" 200 269
+INFO "GET /api/repository/templates/?page_size=1000 HTTP/1.1" 200 514
+INFO "GET /api/cmdb/apps/?page_size=1000 HTTP/1.1" 200 442
+INFO /Users/Zhuanz1/devops-test/devops-platform/backend/apps/system/views.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+April 30, 2026 - 21:56:12
+Django version 6.0.4, using settings 'config.settings'
+Starting development server at http://0.0.0.0:8000/
+Quit the server with CONTROL-C.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+INFO Watching for file changes with StatReloader
+INFO /Users/Zhuanz1/devops-test/devops-platform/backend/apps/system/views.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 01, 2026 - 08:44:49
+Django version 6.0.4, using settings 'config.settings'
+Starting development server at http://0.0.0.0:8000/
+Quit the server with CONTROL-C.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+INFO Watching for file changes with StatReloader
+INFO /Users/Zhuanz1/devops-test/devops-platform/backend/apps/system/urls.py changed, reloading.
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 01, 2026 - 08:46:31
+Django version 6.0.4, using settings 'config.settings'
+Starting development server at http://0.0.0.0:8000/
+Quit the server with CONTROL-C.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+INFO Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 01, 2026 - 08:46:38
+Django version 6.0.4, using settings 'config.settings'
+Starting development server at http://0.0.0.0:8000/
+Quit the server with CONTROL-C.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
